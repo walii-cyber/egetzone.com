@@ -1,0 +1,6 @@
+{
+  "name": "Die Again",
+  "description": "A devious 2D precision troll platformer packed with hidden traps, shifting floors, and instant respawns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
